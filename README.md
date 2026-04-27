@@ -177,3 +177,6 @@ TOP_K         = 4     # number of chunks to retrieve
 
 ---
 
+## 👤 Author
+
+Built for the **AI & Prompt Engineering Final Project** — Suleyman Demirel University, 2025.
